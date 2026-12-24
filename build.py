@@ -25,7 +25,6 @@ ATLAS = {
     'Families In Schools': ('California', 'local', 'Los Angeles'),
     'NYU Furman Center': ('New York', 'local', 'New York'),
     'Regional Plan Association': ('New York', 'local', 'New York'),
-    'Prichard Committee': ('Kentucky', 'statewide', ''),
     'Maryland READS': ('Maryland', 'statewide', ''),
     "The Parents' Campaign Research and Education Fund": ('Mississippi', 'statewide', ''),
     'Think New Mexico': ('New Mexico', 'statewide', ''),

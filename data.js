@@ -4349,22 +4349,6 @@ window.DATA = {
    "scope": "state",
    "city": "",
    "cat": "Education reform"
-  },
-  {
-   "name": "Prichard Committee",
-   "what": "Kentucky group that pushes for early reading and math funding. Opposed the 2024 amendment that would have allowed public money for private schools.",
-   "impact": "Small",
-   "detail": "$10,000 funds about 5.2 hours",
-   "sort": 0.21,
-   "tax": "Tax-deductible",
-   "link": "https://prichardcommittee.org/donate/",
-   "action": "Donate",
-   "note": "",
-   "state": "Kentucky",
-   "also": [],
-   "scope": "state",
-   "city": "",
-   "cat": "Education reform"
   }
  ],
  "national": [
