@@ -5389,6 +5389,18 @@ window.DATA = {
    "cat": "Transit and construction costs"
   },
   {
+   "name": "Smart Growth America",
+   "what": "National group working on land use, transportation and development policy. Transportation for America is one of its programs.",
+   "impact": "Small",
+   "detail": "$10,000 funds about 9 hours",
+   "sort": 0.38,
+   "tax": "Tax-deductible",
+   "link": "https://smartgrowthamerica.salsalabs.org/donate2smartgrowth/index.html",
+   "action": "Donate",
+   "note": "",
+   "cat": "Transit and construction costs"
+  },
+  {
    "name": "Transportation for America",
    "what": "National transit and fix-it-first transportation advocacy, a program of Smart Growth America. Called the 2026 permitting law a step forward with reservations.",
    "impact": "Medium",
