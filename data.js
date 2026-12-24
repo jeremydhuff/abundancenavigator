@@ -1185,6 +1185,22 @@ window.DATA = {
    "cat": "YIMBY and land value tax"
   },
   {
+   "name": "Ranked Choice Voting Maryland",
+   "what": "Small Maryland group campaigning to expand ranked choice voting.",
+   "impact": "Large",
+   "detail": "$10,000 funds about 3.4 weeks",
+   "sort": 24.03,
+   "tax": "Tax-deductible",
+   "link": "https://rcvmd.org/donate",
+   "action": "Donate",
+   "note": "",
+   "state": "Maryland",
+   "also": [],
+   "scope": "state",
+   "city": "",
+   "cat": "Electoral reform"
+  },
+  {
    "name": "Neighbors Welcome! RI",
    "what": "Advocates for more homes in Rhode Island through an annual legislative platform, resident trainings and events.",
    "impact": "Large",
@@ -1623,6 +1639,22 @@ window.DATA = {
    "scope": "state",
    "city": "Minneapolis",
    "cat": "YIMBY and land value tax"
+  },
+  {
+   "name": "CHANGE Illinois",
+   "what": "Illinois group working on fair redistricting, government ethics and open elections, with a separate Action Fund for lobbying.",
+   "impact": "Medium",
+   "detail": "$10,000 funds about 7.4 days (c3), about 4.7 months (c4)",
+   "sort": 7.36,
+   "tax": "c3 arm only is deductible",
+   "link": "https://www.changeil.org/donate/",
+   "action": "Donate",
+   "note": "The top button pays the c4 Action Fund. Use the tax-deductible button for the c3.",
+   "state": "Illinois",
+   "also": [],
+   "scope": "state",
+   "city": "",
+   "cat": "Electoral reform"
   },
   {
    "name": "Public Assets Institute",
@@ -2217,6 +2249,22 @@ window.DATA = {
    "action": "Donate",
    "note": "",
    "state": "Idaho",
+   "also": [],
+   "scope": "state",
+   "city": "",
+   "cat": "State fiscal policy"
+  },
+  {
+   "name": "ThinkTennessee",
+   "what": "Tennessee research and advocacy group working on voting access, housing, child care and workforce policy with leaders of both parties.",
+   "impact": "Medium",
+   "detail": "$10,000 funds about 2.5 days",
+   "sort": 2.53,
+   "tax": "Tax-deductible",
+   "link": "https://www.thinktennessee.org/donate/",
+   "action": "Donate",
+   "note": "",
+   "state": "Tennessee",
    "also": [],
    "scope": "state",
    "city": "",
