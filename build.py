@@ -200,6 +200,8 @@ california = sorted(california + extra_ca, key=lambda r: (r['name'] != 'Californ
 
 # Groups that work in more than one area are listed under each. Based on their write-ups in orgs.json.
 ALSO_UNDER = {
+    'Who Decides': ['Electing swing-district Democrats'],            # Alex Bores's group, added by the list owner
+    'Public First Action': ['Electing swing-district Democrats'],    # added by the list owner; its network backs both parties
     'Niskanen Center': ['YIMBY and land value tax', 'Clean energy abundance'],
     'Institute for Progress': ['Clean energy abundance', 'AI policy', 'Accelerating science'],
     'Federation of American Scientists': ['AI policy', 'Accelerating science'],

@@ -4340,6 +4340,18 @@ window.DATA = {
    "cat": "Electing swing-district Democrats"
   },
   {
+   "name": "Public First Action",
+   "what": "Bipartisan c4 founded by former Rep. Brad Carson pushing AI transparency, child and worker protections, and chip export controls.",
+   "impact": "Large",
+   "detail": "$10,000 funds about 4 weeks (c4), about 1.5 days (super PAC), about 1.4 days (super PAC)",
+   "sort": 27.85,
+   "tax": "Not deductible",
+   "link": "https://publicfirstaction.us/",
+   "action": "Donate",
+   "note": "",
+   "cat": "Electing swing-district Democrats"
+  },
+  {
    "name": "WelcomePAC",
    "what": "Hybrid PAC founded by Lauren Harper and Liam Kerr that recruits and backs centrist Democrats, mainly in Trump-won House districts.",
    "impact": "Medium",
@@ -4347,6 +4359,18 @@ window.DATA = {
    "sort": 1.53,
    "tax": "Not deductible",
    "link": "https://secure.actblue.com/donate/welcomestack",
+   "action": "Donate",
+   "note": "",
+   "cat": "Electing swing-district Democrats"
+  },
+  {
+   "name": "Who Decides",
+   "what": "Nonprofit launched Sept 15, 2026 by Alex Bores (board president) and Anna Myers (executive director).",
+   "impact": "Small",
+   "detail": "Estimate; no spending figure",
+   "sort": 0.29,
+   "tax": "Not deductible",
+   "link": "https://givebutter.com/who-decides-website",
    "action": "Donate",
    "note": "",
    "cat": "Electing swing-district Democrats"
