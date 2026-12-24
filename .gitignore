@@ -1,0 +1,12 @@
+# Research and working files stay local; the site needs only data.js at run time.
+orgs.json
+summary.md
+sizing.md
+sizing-method.md
+states.md
+states.json
+removed_*.json
+local-yimby-working/
+transit-energy-working/
+.claude/
+__pycache__/

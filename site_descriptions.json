@@ -1,0 +1,618 @@
+[
+ {
+  "name": "Urban Phoenix Project",
+  "what": "Advocates for better urban spaces in Phoenix, including protected bike lanes, casitas and ending reverse traffic lanes.",
+  "city": "Phoenix",
+  "lat": 33.448,
+  "lon": -112.074,
+  "unconfirmed": false
+ },
+ {
+  "name": "Palo Alto Forward",
+  "what": "Researches local issues, hosts events and lobbies city officials for more housing and transportation choices.",
+  "city": "Palo Alto",
+  "lat": 37.442,
+  "lon": -122.143,
+  "unconfirmed": false
+ },
+ {
+  "name": "Santa Monica Forward",
+  "what": "Volunteers advocate for housing at all income levels, public safety and the local economy, and host community forums.",
+  "city": "Santa Monica",
+  "lat": 34.019,
+  "lon": -118.491,
+  "unconfirmed": false
+ },
+ {
+  "name": "YIMBY Democrats of San Diego",
+  "what": "Democratic club that backs building more affordable and market-rate homes, especially near transit and jobs, and supports pro-housing candidates.",
+  "city": "San Diego",
+  "lat": 32.716,
+  "lon": -117.161,
+  "unconfirmed": false
+ },
+ {
+  "name": "Livable Sunnyvale",
+  "what": "Promotes affordable housing and transportation options through education, outreach and advocacy.",
+  "city": "Sunnyvale",
+  "lat": 37.369,
+  "lon": -122.036,
+  "unconfirmed": false
+ },
+ {
+  "name": "Circulate San Diego",
+  "what": "Advocates on transportation and land-use policy, does planning work for clients and certifies transit-oriented developments.",
+  "city": "San Diego",
+  "lat": 32.716,
+  "lon": -117.161,
+  "unconfirmed": false
+ },
+ {
+  "name": "Vibrant Englewood",
+  "what": "All-volunteer group advocating for people-first transportation, affordable housing, public schools and local businesses.",
+  "city": "Englewood",
+  "lat": 39.648,
+  "lon": -104.988,
+  "unconfirmed": false
+ },
+ {
+  "name": "Open Communities Alliance",
+  "what": "Civil rights group working to undo housing discrimination, expand affordable options in exclusionary towns and test fair-housing compliance.",
+  "city": "Hartford",
+  "lat": 41.764,
+  "lon": -72.685,
+  "unconfirmed": false
+ },
+ {
+  "name": "Florida Housing Coalition",
+  "what": "Provides training, technical assistance, research and an annual conference to expand and preserve affordable housing.",
+  "city": "Tallahassee",
+  "lat": 30.438,
+  "lon": -84.281,
+  "unconfirmed": false
+ },
+ {
+  "name": "We Make Indiana",
+  "what": "Trains residents and organizes faith communities to work with public officials on safety and health problems.",
+  "city": "South Bend",
+  "lat": 41.676,
+  "lon": -86.252,
+  "unconfirmed": false
+ },
+ {
+  "name": "Montgomery for All",
+  "what": "Coalition for Smarter Growth project advocating county land-use, housing and transit decisions, including more attainable housing.",
+  "city": "Washington, DC",
+  "lat": 39.14,
+  "lon": -77.2,
+  "unconfirmed": false
+ },
+ {
+  "name": "Newton for Everyone",
+  "what": "Campaigns for zoning changes allowing more housing types, petitions the City Council and hosts educational events.",
+  "city": "Newton",
+  "lat": 42.337,
+  "lon": -71.209,
+  "unconfirmed": false
+ },
+ {
+  "name": "Neighbors for More Neighbors",
+  "what": "Advocates for more homes and housing affordability in Minneapolis and across Minnesota.",
+  "city": "Minneapolis",
+  "lat": 44.978,
+  "lon": -93.265,
+  "unconfirmed": false
+ },
+ {
+  "name": "Livable Flathead",
+  "what": "Publishes nonpartisan research on Flathead Valley housing, transportation and land use, including permit maps and plain-language explainers.",
+  "city": "Whitefish",
+  "lat": 48.411,
+  "lon": -114.338,
+  "unconfirmed": false
+ },
+ {
+  "name": "Workforce Housing Coalition of the Greater Seacoast",
+  "what": "Works with towns and employers to expand housing options for workers through events, design charrettes, tours and policy discussion.",
+  "city": "Portsmouth",
+  "lat": 43.072,
+  "lon": -70.763,
+  "unconfirmed": false
+ },
+ {
+  "name": "Better Blocks New Jersey",
+  "what": "Volunteer political committee pushing officials and candidates for more housing, better transit, safer streets and more public space.",
+  "city": "Jersey City",
+  "lat": 40.718,
+  "lon": -74.043,
+  "unconfirmed": false
+ },
+ {
+  "name": "Sustain Charlotte",
+  "what": "Researches development decisions and organizes residents for transit, bike lanes, sidewalks, greenways and affordable housing.",
+  "city": "Charlotte",
+  "lat": 35.227,
+  "lon": -80.843,
+  "unconfirmed": false
+ },
+ {
+  "name": "AHACO",
+  "what": "Member alliance that uses data, research, education and advocacy to close housing gaps.",
+  "city": "Columbus",
+  "lat": 39.961,
+  "lon": -82.999,
+  "unconfirmed": false
+ },
+ {
+  "name": "Portland: Neighbors Welcome",
+  "what": "Advocates city, regional and state reforms for abundant affordable housing, mixed-income neighborhoods and tenant protections.",
+  "city": "Portland",
+  "lat": 45.515,
+  "lon": -122.679,
+  "unconfirmed": false
+ },
+ {
+  "name": "5th Square",
+  "what": "Political action committee that rates, endorses and funds local candidates based on transportation, land-use and public-space positions.",
+  "city": "Philadelphia",
+  "lat": 39.953,
+  "lon": -75.165,
+  "unconfirmed": false
+ },
+ {
+  "name": "Yes! Knoxville",
+  "what": "Advocates zoning and transportation reform for walkable neighborhoods, more housing choices and more community spaces.",
+  "city": "Knoxville",
+  "lat": 35.961,
+  "lon": -83.921,
+  "unconfirmed": false
+ },
+ {
+  "name": "Dallas Housing Coalition",
+  "what": "Coalition of organizations and individuals advocating for building and preserving attainable housing through bond funding and zoning reform.",
+  "city": "Dallas",
+  "lat": 32.777,
+  "lon": -96.797,
+  "unconfirmed": false
+ },
+ {
+  "name": "VOICE",
+  "what": "Interfaith coalition organizing on affordable housing, behavioral health care, leadership development and voter turnout.",
+  "city": "Arlington",
+  "lat": 38.88,
+  "lon": -77.107,
+  "unconfirmed": false
+ },
+ {
+  "name": "Futurewise",
+  "what": "Works on land-use policy, lobbying and legal appeals to protect farms and forests and make cities more livable.",
+  "city": "Seattle",
+  "lat": 47.606,
+  "lon": -122.332,
+  "unconfirmed": false
+ },
+ {
+  "name": "The Urbanist",
+  "what": "Nonprofit news outlet publishing advocacy journalism on transportation, housing and local government in the Puget Sound region.",
+  "city": "Seattle",
+  "lat": 47.606,
+  "lon": -122.332,
+  "unconfirmed": false
+ },
+ {
+  "name": "ShelterJH",
+  "what": "Member organization building grassroots support and political power to address housing insecurity in the Tetons.",
+  "city": "Jackson",
+  "lat": 43.48,
+  "lon": -110.762,
+  "unconfirmed": false
+ },
+ {
+  "name": "East Bay for Everyone",
+  "what": "Volunteers push for more housing, renter protections and better transit at East Bay public meetings, and endorse candidates in local elections.",
+  "city": "Oakland",
+  "lat": 37.8044,
+  "lon": -122.2712,
+  "unconfirmed": false
+ },
+ {
+  "name": "Generation Housing",
+  "what": "Advocates for more, varied and affordable homes in the North Bay, backing pro-housing policies and developments and organizing local residents.",
+  "city": "Santa Rosa",
+  "lat": 38.4404,
+  "lon": -122.7141,
+  "unconfirmed": false
+ },
+ {
+  "name": "Student Homes Coalition",
+  "what": "Students research student housing costs and lobby for state laws to build more homes for California college students.",
+  "city": "Sacramento",
+  "lat": 38.5816,
+  "lon": -121.4944,
+  "unconfirmed": false
+ },
+ {
+  "name": "Fremont for Everyone",
+  "what": "Supports services and affordable housing for homeless residents, opposes ordinances criminalizing homelessness, and runs outreach, mutual aid and donation drives.",
+  "city": "Fremont",
+  "lat": 37.5485,
+  "lon": -121.9886,
+  "unconfirmed": false
+ },
+ {
+  "name": "Cupertino for All",
+  "what": "Residents advocate for more housing, inclusive community services and better transportation in Cupertino, and endorse local election candidates.",
+  "city": "Cupertino",
+  "lat": 37.323,
+  "lon": -122.0322,
+  "unconfirmed": false
+ },
+ {
+  "name": "Seamless Bay Area",
+  "what": "Campaigns to unify the region's fragmented public transit agencies, with integrated fares and a single regional transit authority.",
+  "city": "San Francisco",
+  "lat": 37.7749,
+  "lon": -122.4194,
+  "unconfirmed": false
+ },
+ {
+  "name": "Streets For All",
+  "what": "Advocates for safer streets and less traffic by tracking state bills, publishing voter guides and running street redesign campaigns.",
+  "city": "Los Angeles",
+  "lat": 34.0522,
+  "lon": -118.2437,
+  "unconfirmed": false
+ },
+ {
+  "name": "Pro-Homes Connecticut",
+  "what": "Lobbies for state housing legislation, supports local planning efforts and publishes housing research, including a zoning atlas.",
+  "city": "Hartford",
+  "lat": 41.7658,
+  "lon": -72.6734,
+  "unconfirmed": false
+ },
+ {
+  "name": "Greater Greater Washington",
+  "what": "Publishes news and opinion and advocates for more housing and better transit in the Washington region.",
+  "city": "Washington",
+  "lat": 38.9072,
+  "lon": -77.0369,
+  "unconfirmed": false
+ },
+ {
+  "name": "Gem State Housing Alliance",
+  "what": "Advocates for more homes in Idaho, including backyard cottages, duplexes and starter homes, through policy work, public education and organizing.",
+  "city": "Boise",
+  "lat": 43.615,
+  "lon": -116.2023,
+  "unconfirmed": false
+ },
+ {
+  "name": "Maine Affordable Housing Coalition",
+  "what": "Advocates statewide for building and preserving homes, publishes research and holds an annual housing conference.",
+  "city": "Portland",
+  "lat": 43.6591,
+  "lon": -70.2568,
+  "unconfirmed": false
+ },
+ {
+  "name": "A Better Cambridge",
+  "what": "Volunteers advocate for more housing, more affordable homes and stronger tenant protections in Cambridge through public education and policy advocacy.",
+  "city": "Cambridge",
+  "lat": 42.3736,
+  "lon": -71.1097,
+  "unconfirmed": false
+ },
+ {
+  "name": "WalkUp Roslindale",
+  "what": "Residents push for safer crossings, bus lanes and more housing to make Roslindale walkable, and organize snow clearing and community events.",
+  "city": "Boston",
+  "lat": 42.2832,
+  "lon": -71.127,
+  "unconfirmed": false
+ },
+ {
+  "name": "Sustain Saint Paul",
+  "what": "Volunteers advocate for more homes, low-carbon transportation and land-use reform, focusing on local zoning and urban density.",
+  "city": "Saint Paul",
+  "lat": 44.9537,
+  "lon": -93.09,
+  "unconfirmed": false
+ },
+ {
+  "name": "Housing Action NH",
+  "what": "Coalition that tracks housing bills and works to improve state and federal housing policy for New Hampshire residents.",
+  "city": "Concord",
+  "lat": 43.2081,
+  "lon": -71.5376,
+  "unconfirmed": false
+ },
+ {
+  "name": "Progress Portsmouth",
+  "what": "Publishes guides, tools and research on local housing and urges residents to speak at city public hearings.",
+  "city": "Portsmouth",
+  "lat": 43.0718,
+  "lon": -70.7626,
+  "unconfirmed": false
+ },
+ {
+  "name": "Effective Transit Alliance New York",
+  "what": "Publishes technical reports and testifies on making New York transit faster, more frequent, accessible and cheaper to build and run.",
+  "city": "New York City",
+  "lat": 40.7128,
+  "lon": -74.006,
+  "unconfirmed": false
+ },
+ {
+  "name": "WakeUP Wake County",
+  "what": "Educates and mobilizes residents on growth planning, affordable housing, public transit, land use and environmental justice.",
+  "city": "Raleigh",
+  "lat": 35.7796,
+  "lon": -78.6382,
+  "unconfirmed": false
+ },
+ {
+  "name": "Housing Forward Oklahoma",
+  "what": "Researches housing data, tracks building permits, advocates for policy and works with local and tribal governments and developers.",
+  "city": "Tulsa",
+  "lat": 36.154,
+  "lon": -95.9928,
+  "unconfirmed": false
+ },
+ {
+  "name": "Better Housing Together",
+  "what": "Brings Lane County partners together to increase the supply, variety and affordability of homes, including infill in walkable neighborhoods.",
+  "city": "Eugene",
+  "lat": 44.0521,
+  "lon": -123.0868,
+  "unconfirmed": false
+ },
+ {
+  "name": "Neighbors Welcome! RI",
+  "what": "Advocates for more homes in Rhode Island through an annual legislative platform, resident trainings and events.",
+  "city": "Providence",
+  "lat": 41.824,
+  "lon": -71.4128,
+  "unconfirmed": false
+ },
+ {
+  "name": "Texans for Housing",
+  "what": "Advocates for state policy changes that expand housing opportunities across Texas.",
+  "city": "Austin",
+  "lat": 30.2672,
+  "lon": -97.7431,
+  "unconfirmed": false
+ },
+ {
+  "name": "Wasatch Advocates for Livable Communities",
+  "what": "Expands housing choices through public education, local campaigns, development review and tracking state legislation.",
+  "city": "Salt Lake City",
+  "lat": 40.7608,
+  "lon": -111.891,
+  "unconfirmed": false
+ },
+ {
+  "name": "HousingForward Virginia",
+  "what": "Compiles housing data, researches policy solutions and runs webinars and educational programs with other statewide housing groups.",
+  "city": "Richmond",
+  "lat": 37.5407,
+  "lon": -77.436,
+  "unconfirmed": false
+ },
+ {
+  "name": "Liveable Kirkland",
+  "what": "Works with residents for more homes and walkable neighborhoods, and runs a tool library, bike valet and street cleanup projects.",
+  "city": "Kirkland",
+  "lat": 47.6769,
+  "lon": -122.206,
+  "unconfirmed": false
+ },
+ {
+  "name": "Transportation Choices Coalition",
+  "what": "Lobbies for transit and walking policy and funding across Washington State, with research, public education and coalition building.",
+  "city": "Seattle",
+  "lat": 47.6062,
+  "lon": -122.3321,
+  "unconfirmed": false
+ },
+ {
+  "name": "People for Housing Orange County",
+  "what": "Advocates for building more homes in Orange County through grassroots organizing and local partnerships.",
+  "city": "Santa Ana",
+  "lat": 33.7455,
+  "lon": -117.8677,
+  "unconfirmed": false
+ },
+ {
+  "name": "Call Marin Home",
+  "what": "Coalition that tracks Marin housing projects and policy, sends advocacy alerts and pushes for affordable homes.",
+  "city": "San Rafael",
+  "lat": 37.9735,
+  "lon": -122.5311,
+  "unconfirmed": false
+ },
+ {
+  "name": "Livable Communities Initiative",
+  "what": "Promotes walkable Los Angeles commercial corridors with apartments above shops, wider sidewalks, bike lanes and trees.",
+  "city": "Los Angeles",
+  "lat": 34.0522,
+  "lon": -118.2437,
+  "unconfirmed": false
+ },
+ {
+  "name": "Housing Leadership Council of San Mateo County",
+  "what": "Works with residents and local leaders to create and preserve affordable homes in San Mateo County.",
+  "city": "San Mateo",
+  "lat": 37.563,
+  "lon": -122.3255,
+  "unconfirmed": false
+ },
+ {
+  "name": "Catalyze SV",
+  "what": "Works for sustainable, equitable and lively places for people in Silicon Valley.",
+  "city": "San Jose",
+  "lat": 37.3382,
+  "lon": -121.8863,
+  "unconfirmed": false
+ },
+ {
+  "name": "Vibrant Littleton",
+  "what": "Connects Littleton residents and city officials around safer streets, attainable housing, strong schools and local businesses.",
+  "city": "Littleton",
+  "lat": 39.6133,
+  "lon": -105.0166,
+  "unconfirmed": false
+ },
+ {
+  "name": "Partnership for Strong Communities",
+  "what": "Does research, coalition work and advocacy for Connecticut state policy on affordable, stable homes.",
+  "city": "Hartford",
+  "lat": 41.7658,
+  "lon": -72.6734,
+  "unconfirmed": false
+ },
+ {
+  "name": "Coalition for Smarter Growth",
+  "what": "Advocates for affordable housing, public transit, walkable and bikeable streets and limits on sprawl in the Washington region.",
+  "city": "Washington",
+  "lat": 38.9072,
+  "lon": -77.0369,
+  "unconfirmed": false
+ },
+ {
+  "name": "Chicago Growth Project",
+  "what": "Political action committee that backs Chicago candidates who favor more housing, transit and business growth.",
+  "city": "Chicago",
+  "lat": 41.8781,
+  "lon": -87.6298,
+  "unconfirmed": false
+ },
+ {
+  "name": "Urbanist Coalition of Portland",
+  "what": "Volunteers who advocate for mid-density housing, transit and biking, and run low-cost street improvement projects.",
+  "city": "Portland",
+  "lat": 43.6591,
+  "lon": -70.2568,
+  "unconfirmed": false
+ },
+ {
+  "name": "Brookline for Everyone",
+  "what": "Residents who push for more housing and zoning reform in town, endorse candidates and encourage civic participation.",
+  "city": "Brookline",
+  "lat": 42.3318,
+  "lon": -71.1212,
+  "unconfirmed": false
+ },
+ {
+  "name": "TransitMatters",
+  "what": "Advocates for better MBTA service, including modern regional rail and bus redesign, and publishes transit data tools.",
+  "city": "Boston",
+  "lat": 42.3601,
+  "lon": -71.0589,
+  "unconfirmed": false
+ },
+ {
+  "name": "Shelter WF",
+  "what": "Advocates for more housing in Whitefish and the Flathead Valley and for state housing policy in Montana.",
+  "city": "Whitefish",
+  "lat": 48.4111,
+  "lon": -114.3376,
+  "unconfirmed": false
+ },
+ {
+  "name": "603 Forward",
+  "what": "Trains and supports young people running for office and campaigns on affordable housing and democracy.",
+  "city": "Concord",
+  "lat": 43.2081,
+  "lon": -71.5376,
+  "unconfirmed": false
+ },
+ {
+  "name": "New Hampshire Youth Movement",
+  "what": "Youth-led group that organizes young New Hampshire residents through local hubs, volunteering and voter outreach.",
+  "city": "Concord",
+  "lat": 43.2081,
+  "lon": -71.5376,
+  "unconfirmed": false
+ },
+ {
+  "name": "MountainTrue",
+  "what": "Protects rivers and forests and advocates for housing, transit and public spaces in the southern Blue Ridge.",
+  "city": "Asheville",
+  "lat": 35.5951,
+  "lon": -82.5515,
+  "unconfirmed": false
+ },
+ {
+  "name": "Shameful Nuisance",
+  "what": "Publishes a local civics blog and advocates for more equitable housing and green space in Chapel Hill and Carrboro.",
+  "city": "Chapel Hill",
+  "lat": 35.9132,
+  "lon": -79.0558,
+  "unconfirmed": false
+ },
+ {
+  "name": "1000 Friends of Oregon",
+  "what": "Works on land use and housing policy to protect farms, forests and natural areas and build livable communities.",
+  "city": "Portland",
+  "lat": 45.5152,
+  "lon": -122.6784,
+  "unconfirmed": false
+ },
+ {
+  "name": "10,000 Friends of Pennsylvania",
+  "what": "Researches and advocates land use planning reform, property tax reform and reinvestment in existing Pennsylvania communities.",
+  "city": "Harrisburg",
+  "lat": 40.2732,
+  "lon": -76.8867,
+  "unconfirmed": false
+ },
+ {
+  "name": "Grow Smart Rhode Island",
+  "what": "Researches and advocates smart growth, supports Main Street business districts and promotes walking and transit in Rhode Island.",
+  "city": "Providence",
+  "lat": 41.824,
+  "lon": -71.4128,
+  "unconfirmed": false
+ },
+ {
+  "name": "AURA",
+  "what": "Volunteers who advocate for more homes, better train and bus service, protected bike lanes and sidewalks.",
+  "city": "Austin",
+  "lat": 30.2672,
+  "lon": -97.7431,
+  "unconfirmed": false
+ },
+ {
+  "name": "Let's Build Homes",
+  "what": "Coalition that lobbies the Vermont legislature for pro-housing bills and organizes local supporters.",
+  "city": "Montpelier",
+  "lat": 44.2601,
+  "lon": -72.5754,
+  "unconfirmed": false
+ },
+ {
+  "name": "Northern Virginia Affordable Housing Alliance",
+  "what": "Uses education, policy advocacy and local alliances to expand affordable housing supply and access in Northern Virginia.",
+  "city": "Reston",
+  "lat": 38.9586,
+  "lon": -77.357,
+  "unconfirmed": false
+ },
+ {
+  "name": "Housing Development Consortium",
+  "what": "Membership association that advocates for and trains organizations and businesses building and preserving affordable housing in King County.",
+  "city": "Seattle",
+  "lat": 47.6062,
+  "lon": -122.3321,
+  "unconfirmed": false
+ },
+ {
+  "name": "1000 Friends of Wisconsin",
+  "what": "Helps Wisconsin communities and governments with land use, transportation, housing and climate planning through education and policy work.",
+  "city": "Stevens Point",
+  "lat": 44.5236,
+  "lon": -89.5746,
+  "unconfirmed": false
+ }
+]

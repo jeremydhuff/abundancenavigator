@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>State and local atlas · Abundance Charity Navigator</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <a class="brand" href="index.html">Abundance Charity Navigator</a>
+    <nav>
+      <a href="index.html">&larr; Home</a>
+      <a href="national.html">National organizations</a>
+      <a href="atlas.html" aria-current="page">State and local atlas</a>
+    </nav>
+  </header>
+
+  <section id="atlas">
+    <div class="filters" id="filters" role="group" aria-label="Filter groups by cause"></div>
+    <div class="atlas">
+      <div class="mapbox">
+        <div class="bar">
+          <div class="legend">
+            <span><svg width="14" height="14"><circle cx="7" cy="7" r="7" fill="#3F464D"/></svg>Statewide</span>
+            <span><svg width="14" height="14"><circle cx="7" cy="7" r="4" fill="#fff" stroke="#3F464D" stroke-width="2"/></svg>Local</span>
+          </div>
+          <div>
+            <select id="pick" aria-label="Choose a state"></select>
+            <button id="back" type="button" hidden>Whole country</button>
+          </div>
+        </div>
+        <svg id="map" viewBox="0 0 975 610" role="img" aria-label="Map of the United States with statewide and local groups"></svg>
+      </div>
+      <div id="ledger" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <p class="note" id="foot"></p>
+<div id="tip" hidden></div>
+</div>
+<script src="d3.min.js"></script>
+<script src="topojson-client.min.js"></script>
+<script src="us-states.js"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
