@@ -157,7 +157,9 @@
       .attr('class', f => 'st' + (inState(f.properties.name).length ? ' has' : ''))
       .on('click', (e, f) => select(f.properties.name === selected ? null : f.properties.name))
       .on('mousemove', (e, f) => tip(e, f.properties.name + ' · ' + inState(f.properties.name).length + ' groups'))
-      .on('mouseleave', () => tip());
+      .on('mouseleave', () => tip())
+      /* Neighbours drawn later paint over a shared border, so bring the outlined state to the front. */
+      .on('mouseenter', function () { d3.select(this).raise(); gStates.select('.on').raise(); });
     gMarks = svg.append('g');
     select(selected, true);
   }
@@ -323,6 +325,7 @@
     gStates.selectAll('path')
       .classed('on', f => f.properties.name === name)
       .classed('off', f => !!name && f.properties.name !== name);
+    gStates.select('.on').raise();
     const move = `translate(${t.x},${t.y}) scale(${t.k})`;
     gMarks.selectAll('*').remove();
     const still = instant || matchMedia('(prefers-reduced-motion: reduce)').matches;
