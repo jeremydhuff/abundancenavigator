@@ -35,6 +35,28 @@ ATLAS = {
     'FairVote Minnesota': ('Minnesota', 'statewide', ''),
     'CHANGE Illinois': ('Illinois', 'statewide', ''),
     'Ranked Choice Voting Maryland': ('Maryland', 'statewide', ''),
+    "BetaNYC": ("New York", "local", "New York"),
+    "Better Ballot SC": ("South Carolina", "statewide", ""),
+    "Better Boundaries": ("Utah", "statewide", ""),
+    "CLOUT (Citizens of Louisville Organized and United Together)": ("Kentucky", "local", "Louisville"),
+    "Cal RCV": ("California", "statewide", ""),
+    "Center for an Urban Future": ("New York", "local", "New York"),
+    "Citizens Union": ("New York", "statewide", ""),
+    "Colorado Kids Identified with Dyslexia (COKID)": ("Colorado", "statewide", ""),
+    "Decoding Dyslexia Oregon": ("Oregon", "statewide", ""),
+    "FairVote Illinois": ("Illinois", "statewide", ""),
+    "FairVote Washington": ("Washington", "statewide", ""),
+    "Independent Voter Project": ("California", "statewide", ""),
+    "MassPotential": ("Massachusetts", "statewide", ""),
+    "NH Ranked Choice Voting": ("New Hampshire", "statewide", ""),
+    "NM Voters First": ("New Mexico", "statewide", ""),
+    "Ocean State RCV": ("Rhode Island", "statewide", ""),
+    "Parents for Reading Justice": ("Ohio", "local", "Upper Arlington"),
+    "ProRep Coalition": ("California", "statewide", ""),
+    "Rank MI Vote": ("Michigan", "statewide", ""),
+    "Unite NY": ("New York", "statewide", ""),
+    "Voter Choice Arizona": ("Arizona", "statewide", ""),
+    "Voter Choice Massachusetts": ("Massachusetts", "statewide", ""),
 }
 # Which state holds the marker when one group is listed under several.
 HOME = {'Sightline Institute': 'Washington', 'Greater Greater Washington': 'District of Columbia',
@@ -70,6 +92,10 @@ BY_NAME = {
     'Habitat for Humanity International': 'Global health and direct aid',
 }
 NOTES = {  # only where the donation link can mislead
+    'Citizens Union': 'The page does not say which arm a gift funds.',
+    'Seattle Subway': 'This page pays the arm that is not deductible. It links to the deductible Foundation.',
+    'Wyoming Neighbors for Housing': 'This form pays the c4. The deductible c3 form is at wyoneighborsfoundation.org/donate-1.',
+    'Beltline Rail Now': 'IRS records show a c4, so do not assume a gift is deductible.',
     'CHANGE Illinois': 'The top button pays the c4 Action Fund. Use the tax-deductible button for the c3.',
     'Clean Tomorrow': 'The page does not say whether the c3 or c4 receives the gift.',
     'Abundant Housing LA': 'This page pays the c4. The deductible c3 form is separate.',
@@ -178,10 +204,12 @@ for r in atlas.values():
 # ---- cause for each atlas group, using the national categories ----
 TRANSIT = {'TransitMatters', 'Seamless Bay Area', 'Transportation Choices Coalition', 'Streets For All',
            'Circulate San Diego', 'Effective Transit Alliance New York'}
-ATLAS_AREA = {'State policy': 'State fiscal policy', 'California state capacity and transit': 'State capacity'}
+ATLAS_AREA = {'State policy': 'State fiscal policy', 'California state capacity and transit': 'State capacity',
+              'Abundance and state capacity': 'State capacity'}
 for name, r in atlas.items():
     area = orgs[name]['area'] if name in orgs else 'State and city housing groups'
-    r['cat'] = 'Transit and construction costs' if name in TRANSIT else ATLAS_AREA.get(area) or BY_NAME.get(name) or BY_AREA[area]
+    transit = name in TRANSIT or any(h.get('focus') == 'transit' for _, h in listed.get(name, []))
+    r['cat'] = 'Transit and construction costs' if transit else ATLAS_AREA.get(area) or BY_NAME.get(name) or BY_AREA[area]
 
 # ---- national ----
 national = []
@@ -207,6 +235,7 @@ california = sorted(california + extra_ca, key=lambda r: (r['name'] != 'Californ
 
 # Groups that work in more than one area are listed under each. Based on their write-ups in orgs.json.
 ALSO_UNDER = {
+    'Taxpayers for Common Sense': ['Fiscal sustainability'],
     'Who Decides': ['Electing swing-district Democrats'],            # Alex Bores's group, added by the list owner
     'Public First Action': ['Electing swing-district Democrats'],    # added by the list owner; its network backs both parties
     'Niskanen Center': ['YIMBY and land value tax', 'Clean energy abundance'],

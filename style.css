@@ -99,11 +99,11 @@ header nav a[aria-current]{color:var(--ink);border-bottom-color:var(--blue)}
 .mk.state circle{fill:var(--c,var(--mark));stroke:var(--bg)}
 .mk.local circle{fill:var(--bg);stroke:var(--c,var(--mark))}
 .mk.hot circle{fill:var(--ink);stroke:var(--ink)}
-.filters{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
-.filters button{font:inherit;font-size:13.5px;font-weight:600;display:flex;align-items:center;gap:7px;padding:6px 11px;background:var(--bg);color:var(--ink);border:1px solid var(--rule-2);cursor:pointer}
+.filters{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px}
+.filters button{font:inherit;font-size:13.5px;font-weight:600;display:flex;align-items:center;gap:7px;padding:6px 9px;background:var(--bg);color:var(--ink);border:1px solid var(--rule-2);cursor:pointer}
 .filters button:hover{border-color:var(--c,var(--ink))}
 /* back arrow: same box as the cause buttons, filled black; stretches to their height */
-.filters button.up{justify-content:center;padding:6px 14px;background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.filters button.up{justify-content:center;padding:6px 11px;background:var(--ink);border-color:var(--ink);color:var(--bg)}
 .filters button i{width:10px;height:10px;background:var(--c,var(--mark))}
 .filters button[aria-pressed=true]{background:var(--c,var(--mark));border-color:var(--c,var(--mark));color:var(--bg)}
 .filters button[aria-pressed=true] i{background:var(--bg)}

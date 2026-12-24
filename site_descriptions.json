@@ -614,5 +614,349 @@
   "lat": 44.5236,
   "lon": -89.5746,
   "unconfirmed": false
+ },
+ {
+  "name": "LINK Houston",
+  "what": "Campaigns for better bus service and streets in Houston.",
+  "city": "Houston",
+  "lat": 29.76,
+  "lon": -95.37,
+  "unconfirmed": false
+ },
+ {
+  "name": "Transit Alliance Miami",
+  "what": "Runs data-backed bus, walking and biking campaigns in Miami.",
+  "city": "Miami",
+  "lat": 25.762,
+  "lon": -80.192,
+  "unconfirmed": false
+ },
+ {
+  "name": "Transportation Riders United",
+  "what": "Advocates for Metro Detroit transit riders.",
+  "city": "Detroit",
+  "lat": 42.331,
+  "lon": -83.046,
+  "unconfirmed": false
+ },
+ {
+  "name": "San Francisco Transit Riders",
+  "what": "Organizes riders to push for better Muni service and funding.",
+  "city": "San Francisco",
+  "lat": 37.775,
+  "lon": -122.419,
+  "unconfirmed": false
+ },
+ {
+  "name": "All Aboard Ohio",
+  "what": "Advocates for passenger rail and public transit across Ohio.",
+  "city": "Columbus",
+  "lat": 39.961,
+  "lon": -82.999,
+  "unconfirmed": false
+ },
+ {
+  "name": "Reconnect Rochester",
+  "what": "Advocates for transit, walking and biking in Rochester.",
+  "city": "Rochester",
+  "lat": 43.157,
+  "lon": -77.615,
+  "unconfirmed": false
+ },
+ {
+  "name": "Tri-State Transportation Campaign",
+  "what": "Policy and organizing for transit and safer streets in New York, New Jersey and Connecticut.",
+  "city": "New York",
+  "lat": 40.713,
+  "lon": -74.006,
+  "unconfirmed": false
+ },
+ {
+  "name": "Beltline Rail Now",
+  "what": "Campaigns for light rail on the Atlanta Beltline.",
+  "city": "Atlanta",
+  "lat": 33.749,
+  "lon": -84.388,
+  "unconfirmed": false
+ },
+ {
+  "name": "Propel ATL",
+  "what": "Advocates for walking, biking and transit in Atlanta.",
+  "city": "Atlanta",
+  "lat": 33.749,
+  "lon": -84.388,
+  "unconfirmed": false
+ },
+ {
+  "name": "Walk Bike Nashville",
+  "what": "Advocates for walking and biking in Nashville and backed the transit tax plan.",
+  "city": "Nashville",
+  "lat": 36.163,
+  "lon": -86.782,
+  "unconfirmed": false
+ },
+ {
+  "name": "Active Transportation Alliance",
+  "what": "Advocates for walking, biking and transit in the Chicago region.",
+  "city": "Chicago",
+  "lat": 41.878,
+  "lon": -87.63,
+  "unconfirmed": false
+ },
+ {
+  "name": "TransForm",
+  "what": "Advocates for transit, housing and climate policy in California.",
+  "city": "Oakland",
+  "lat": 37.804,
+  "lon": -122.271,
+  "unconfirmed": false
+ },
+ {
+  "name": "Seattle Subway",
+  "what": "Volunteer campaign for more light rail around Seattle.",
+  "city": "Seattle",
+  "lat": 47.606,
+  "lon": -122.332,
+  "unconfirmed": false
+ },
+ {
+  "name": "All Aboard Washington",
+  "what": "Advocates for passenger and freight rail in Washington.",
+  "city": "Seattle",
+  "lat": 47.606,
+  "lon": -122.332,
+  "unconfirmed": false
+ },
+ {
+  "name": "RailPAC",
+  "what": "All-volunteer passenger rail advocacy in California.",
+  "city": "San Francisco",
+  "lat": 37.775,
+  "lon": -122.419,
+  "unconfirmed": false
+ },
+ {
+  "name": "Colorado Rail Passenger Association",
+  "what": "Advocates for passenger rail in Colorado.",
+  "city": "Denver",
+  "lat": 39.739,
+  "lon": -104.99,
+  "unconfirmed": false
+ },
+ {
+  "name": "All Aboard NC",
+  "what": "Advocates for passenger rail service and funding in North Carolina.",
+  "city": "Raleigh",
+  "lat": 35.78,
+  "lon": -78.639,
+  "unconfirmed": false
+ },
+ {
+  "name": "Empire State Passengers Association",
+  "what": "Rail riders' association for New York State.",
+  "city": "Poughkeepsie",
+  "lat": 41.7,
+  "lon": -73.921,
+  "unconfirmed": false
+ },
+ {
+  "name": "TrainRiders/Northeast",
+  "what": "Advocates for passenger rail in Maine, New Hampshire and Massachusetts.",
+  "city": "Portland",
+  "lat": 43.659,
+  "lon": -70.257,
+  "unconfirmed": false
+ },
+ {
+  "name": "Citizens for Regional Transit",
+  "what": "Pushes to extend Buffalo's Metro Rail and improve transit.",
+  "city": "Buffalo",
+  "lat": 42.886,
+  "lon": -78.878,
+  "unconfirmed": false
+ },
+ {
+  "name": "Passengers United",
+  "what": "Volunteer riders' coalition working on New York bus network redesign.",
+  "city": "New York",
+  "lat": 40.713,
+  "lon": -74.006,
+  "unconfirmed": false
+ },
+ {
+  "name": "Las Vegans for Better Transit",
+  "what": "Advocates for better transit and walkable neighborhoods in Las Vegas.",
+  "city": "Las Vegas",
+  "lat": 36.17,
+  "lon": -115.14,
+  "unconfirmed": false
+ },
+ {
+  "name": "Wisconsin Transit Riders Alliance",
+  "what": "Riders' advocacy for transit funding in Wisconsin.",
+  "city": "Madison",
+  "lat": 43.073,
+  "lon": -89.401,
+  "unconfirmed": false
+ },
+ {
+  "name": "Sacramento Advocates for Rail and Transit",
+  "what": "Coalition for more and better rail and transit around Sacramento.",
+  "city": "Sacramento",
+  "lat": 38.582,
+  "lon": -121.494,
+  "unconfirmed": false
+ },
+ {
+  "name": "Action Committee for Transit",
+  "what": "Volunteer transit advocates in Montgomery County.",
+  "city": "Silver Spring",
+  "lat": 38.991,
+  "lon": -77.026,
+  "unconfirmed": false
+ },
+ {
+  "name": "San Antonians for Rail Transit",
+  "what": "Members' group pushing for rail transit and passenger rail in San Antonio.",
+  "city": "San Antonio",
+  "lat": 29.424,
+  "lon": -98.494,
+  "unconfirmed": false
+ },
+ {
+  "name": "Kansas City Regional Transit Alliance",
+  "what": "Volunteer alliance for regional transit around Kansas City.",
+  "city": "Kansas City",
+  "lat": 39.1,
+  "lon": -94.579,
+  "unconfirmed": false
+ },
+ {
+  "name": "Bus Riders of Roanoke",
+  "what": "Riders' group advocating better bus service in Roanoke.",
+  "city": "Roanoke",
+  "lat": 37.271,
+  "lon": -79.941,
+  "unconfirmed": false
+ },
+ {
+  "name": "Wisconsin Association of Railroad Passengers",
+  "what": "Advocates for passenger rail in Wisconsin.",
+  "city": "West Allis",
+  "lat": 43.017,
+  "lon": -88.007,
+  "unconfirmed": false
+ },
+ {
+  "name": "Open Plans",
+  "what": "Advocates for better streets and public space in New York.",
+  "city": "New York",
+  "lat": 40.713,
+  "lon": -74.006,
+  "unconfirmed": false
+ },
+ {
+  "name": "Wyoming Neighbors for Housing",
+  "what": "Organizes for backyard units, duplexes, smaller lots, less required parking and faster permits.",
+  "city": "Cheyenne",
+  "lat": 41.14,
+  "lon": -104.82,
+  "unconfirmed": false
+ },
+ {
+  "name": "CalHDF",
+  "what": "Sues cities that break state housing law.",
+  "city": "Oakland",
+  "lat": 37.804,
+  "lon": -122.271,
+  "unconfirmed": false
+ },
+ {
+  "name": "Housing Land Advocates",
+  "what": "Volunteer group that appeals and comments on land use decisions so housing gets allowed.",
+  "city": "Portland",
+  "lat": 45.515,
+  "lon": -122.678,
+  "unconfirmed": false
+ },
+ {
+  "name": "Santa Fe Housing Action Coalition",
+  "what": "Pushes to allow duplexes and multiplexes in every neighborhood and to speed up review.",
+  "city": "Santa Fe",
+  "lat": 35.687,
+  "lon": -105.938,
+  "unconfirmed": false
+ },
+ {
+  "name": "Housing Alliance of Pennsylvania",
+  "what": "Pushes bills for backyard units, 2 to 4 unit homes, lower parking minimums and apartments in office zones.",
+  "city": "Philadelphia",
+  "lat": 39.953,
+  "lon": -75.165,
+  "unconfirmed": false
+ },
+ {
+  "name": "Fair Share Housing Center",
+  "what": "Sues and negotiates to make towns zone for affordable homes.",
+  "city": "Cherry Hill",
+  "lat": 39.935,
+  "lon": -75.031,
+  "unconfirmed": false
+ },
+ {
+  "name": "Housing North",
+  "what": "Regional housing advocacy in northwest Michigan, including local zoning changes.",
+  "city": "Traverse City",
+  "lat": 44.763,
+  "lon": -85.621,
+  "unconfirmed": false
+ },
+ {
+  "name": "GrowSmart Maine",
+  "what": "Smart-growth group that testifies on housing and land use bills.",
+  "city": "Augusta",
+  "lat": 44.31,
+  "lon": -69.779,
+  "unconfirmed": false
+ },
+ {
+  "name": "Parents for Reading Justice",
+  "what": "Helps parent groups push schools to use evidence-based reading instruction.",
+  "city": "Upper Arlington",
+  "lat": 40.0,
+  "lon": -83.063,
+  "unconfirmed": false
+ },
+ {
+  "name": "CLOUT (Citizens of Louisville Organized and United Together)",
+  "what": "Coalition of congregations that won a phonics curriculum in Jefferson County schools and now works on older struggling readers.",
+  "city": "Louisville",
+  "lat": 38.253,
+  "lon": -85.759,
+  "unconfirmed": false
+ },
+ {
+  "name": "Center for an Urban Future",
+  "what": "Research and proposals on how New York City can build, hire and buy faster (City Futures Inc.).",
+  "city": "New York",
+  "lat": 40.713,
+  "lon": -74.006,
+  "unconfirmed": false
+ },
+ {
+  "name": "BetaNYC",
+  "what": "Pushes for better city technology and open data.",
+  "city": "New York",
+  "lat": 40.713,
+  "lon": -74.006,
+  "unconfirmed": false
+ },
+ {
+  "name": "Housing Hawai\u02bbi's Future",
+  "what": "Advocates for more housing in Hawai\u02bbi, led by and for young residents.",
+  "city": "Honolulu",
+  "lat": 21.307,
+  "lon": -157.858,
+  "unconfirmed": false
  }
 ]
