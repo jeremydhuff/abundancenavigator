@@ -45,14 +45,14 @@ CITIES = {  # lat, lon for local groups not covered by site_descriptions.json
 }
 
 CATEGORIES = ['YIMBY and land value tax', 'Clean energy abundance', 'AI policy', 'Abundance and state capacity',
-              'Construction costs and transit', 'Accelerating science', 'Education reform', 'Health reform',
+              'Transit and construction costs', 'Accelerating science', 'Education reform', 'Health reform',
               'Fiscal sustainability', 'Electoral reform', 'Electing swing-district Democrats',
               'Global health and direct aid']
 BY_AREA = {
     'AI policy and politics': 'AI policy', 'Abundance and state capacity': 'Abundance and state capacity',
     'Housing (YIMBY)': 'YIMBY and land value tax', 'State and city housing groups': 'YIMBY and land value tax',
     'Land value tax and land reform': 'YIMBY and land value tax', 'Energy': 'Clean energy abundance',
-    'Construction costs': 'Construction costs and transit', 'Transit': 'Construction costs and transit',
+    'Construction costs': 'Transit and construction costs', 'Transit': 'Transit and construction costs',
     'Science acceleration and public goods': 'Accelerating science',
     'Education (reading, math and advanced classes)': 'Education reform',
     'Health costs and health reform': 'Health reform', 'Federal policy': 'Fiscal sustainability',
@@ -182,11 +182,6 @@ ATLAS_AREA = {'State policy': 'State fiscal policy', 'California state capacity 
 for name, r in atlas.items():
     area = orgs[name]['area'] if name in orgs else 'State and city housing groups'
     r['cat'] = 'Transit and construction costs' if name in TRANSIT else ATLAS_AREA.get(area) or BY_NAME.get(name) or BY_AREA[area]
-
-# The atlas puts transit first in this label; the national page keeps its own name.
-for r in atlas.values():
-    if r['cat'] == 'Construction costs and transit':
-        r['cat'] = 'Transit and construction costs'
 
 # ---- national ----
 national = []

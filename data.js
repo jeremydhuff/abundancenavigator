@@ -5,7 +5,7 @@ window.DATA = {
   "Clean energy abundance",
   "AI policy",
   "Abundance and state capacity",
-  "Construction costs and transit",
+  "Transit and construction costs",
   "Accelerating science",
   "Education reform",
   "Health reform",
@@ -4018,7 +4018,7 @@ window.DATA = {
    "link": "https://enotrans.org/support-eno/",
    "action": "Donate",
    "note": "",
-   "cat": "Construction costs and transit"
+   "cat": "Transit and construction costs"
   },
   {
    "name": "Transportation for America",
@@ -4030,7 +4030,7 @@ window.DATA = {
    "link": "https://smartgrowthamerica.org/donate-to-sga/",
    "action": "Donate",
    "note": "",
-   "cat": "Construction costs and transit"
+   "cat": "Transit and construction costs"
   },
   {
    "name": "Terner Labs",
@@ -4042,7 +4042,7 @@ window.DATA = {
    "link": "https://donorbox.org/terner-labs-donations",
    "action": "Donate",
    "note": "",
-   "cat": "Construction costs and transit"
+   "cat": "Transit and construction costs"
   },
   {
    "name": "Center for Building in North America",
@@ -4054,7 +4054,7 @@ window.DATA = {
    "link": "https://centerforbuilding.org/donate",
    "action": "Donate",
    "note": "",
-   "cat": "Construction costs and transit"
+   "cat": "Transit and construction costs"
   },
   {
    "name": "Balsa Research",
@@ -4066,7 +4066,7 @@ window.DATA = {
    "link": "https://www.every.org/balsa-research",
    "action": "Donate",
    "note": "",
-   "cat": "Construction costs and transit"
+   "cat": "Transit and construction costs"
   },
   {
    "name": "Coefficient Giving multi-donor funds",

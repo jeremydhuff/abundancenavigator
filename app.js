@@ -4,7 +4,7 @@
   const CA = 'Abundance in California';
   /* one colour per cause; identity only */
   const COLOR = {
-    'YIMBY and land value tax': '#0072B2', 'Construction costs and transit': '#C24E00', 'Transit and construction costs': '#C24E00',
+    'YIMBY and land value tax': '#0072B2', 'Transit and construction costs': '#C24E00',
     'Education reform': '#8E3B8C', 'Fiscal sustainability': '#00795C', 'Abundance and state capacity': '#7A0019',
     'State fiscal policy': '#00795C',
     'State capacity': '#7A0019',
