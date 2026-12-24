@@ -164,7 +164,7 @@ window.DATA = {
    "city": "Los Angeles",
    "lat": 34.0522,
    "lon": -118.2437,
-   "cat": "Construction costs and transit"
+   "cat": "Transit and construction costs"
   },
   {
    "name": "Circulate San Diego",
@@ -182,7 +182,7 @@ window.DATA = {
    "city": "San Diego",
    "lat": 32.716,
    "lon": -117.161,
-   "cat": "Construction costs and transit"
+   "cat": "Transit and construction costs"
   },
   {
    "name": "Seamless Bay Area",
@@ -200,7 +200,7 @@ window.DATA = {
    "city": "San Francisco Bay Area",
    "lat": 37.7749,
    "lon": -122.4194,
-   "cat": "Construction costs and transit"
+   "cat": "Transit and construction costs"
   },
   {
    "name": "Housing Leadership Council of San Mateo County",
@@ -507,7 +507,7 @@ window.DATA = {
   "YIMBY and land value tax",
   "State fiscal policy",
   "Education reform",
-  "Construction costs and transit",
+  "Transit and construction costs",
   "State capacity",
   "Electoral reform"
  ],
@@ -1112,7 +1112,7 @@ window.DATA = {
    "city": "New York City",
    "lat": 40.7128,
    "lon": -74.006,
-   "cat": "Construction costs and transit"
+   "cat": "Transit and construction costs"
   },
   {
    "name": "Shameful Nuisance",
@@ -1370,7 +1370,7 @@ window.DATA = {
    "city": "San Francisco Bay Area",
    "lat": 37.7749,
    "lon": -122.4194,
-   "cat": "Construction costs and transit"
+   "cat": "Transit and construction costs"
   },
   {
    "name": "Pro-Homes Connecticut",
@@ -1558,7 +1558,7 @@ window.DATA = {
    "also": [],
    "scope": "state",
    "city": "Boston",
-   "cat": "Construction costs and transit"
+   "cat": "Transit and construction costs"
   },
   {
    "name": "1000 Friends of Wisconsin",
@@ -1722,7 +1722,7 @@ window.DATA = {
    "city": "Los Angeles",
    "lat": 34.0522,
    "lon": -118.2437,
-   "cat": "Construction costs and transit"
+   "cat": "Transit and construction costs"
   },
   {
    "name": "New Hampshire Youth Movement",
@@ -2284,7 +2284,7 @@ window.DATA = {
    "also": [],
    "scope": "state",
    "city": "Seattle",
-   "cat": "Construction costs and transit"
+   "cat": "Transit and construction costs"
   },
   {
    "name": "Washington State Budget and Policy Center",
@@ -2430,7 +2430,7 @@ window.DATA = {
    "city": "San Diego",
    "lat": 32.716,
    "lon": -117.161,
-   "cat": "Construction costs and transit"
+   "cat": "Transit and construction costs"
   },
   {
    "name": "Housing Development Consortium",
@@ -2940,7 +2940,7 @@ window.DATA = {
    "city": "New York",
    "lat": 40.713,
    "lon": -74.006,
-   "cat": "Construction costs and transit"
+   "cat": "Transit and construction costs"
   },
   {
    "name": "MountainTrue",

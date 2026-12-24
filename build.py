@@ -181,7 +181,12 @@ TRANSIT = {'TransitMatters', 'Seamless Bay Area', 'Transportation Choices Coalit
 ATLAS_AREA = {'State policy': 'State fiscal policy', 'California state capacity and transit': 'State capacity'}
 for name, r in atlas.items():
     area = orgs[name]['area'] if name in orgs else 'State and city housing groups'
-    r['cat'] = 'Construction costs and transit' if name in TRANSIT else ATLAS_AREA.get(area) or BY_NAME.get(name) or BY_AREA[area]
+    r['cat'] = 'Transit and construction costs' if name in TRANSIT else ATLAS_AREA.get(area) or BY_NAME.get(name) or BY_AREA[area]
+
+# The atlas puts transit first in this label; the national page keeps its own name.
+for r in atlas.values():
+    if r['cat'] == 'Construction costs and transit':
+        r['cat'] = 'Transit and construction costs'
 
 # ---- national ----
 national = []
@@ -195,7 +200,7 @@ for name, o in orgs.items():
 
 # "Abundance in California": the state's housing, building and state-capacity groups,
 # shown as one panel on the national page. They stay on the atlas as well.
-ABUNDANCE = {'YIMBY and land value tax', 'Construction costs and transit', 'State capacity'}
+ABUNDANCE = {'YIMBY and land value tax', 'Transit and construction costs', 'State capacity'}
 california = sorted((r for r in atlas.values() if r['state'] == 'California' and r['cat'] in ABUNDANCE),
                     key=lambda r: (r['name'] != 'California YIMBY', r['scope'] != 'state', -r['sort']))
 
