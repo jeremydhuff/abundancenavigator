@@ -35,6 +35,7 @@ ATLAS = {
     'FairVote Minnesota': ('Minnesota', 'statewide', ''),
     'CHANGE Illinois': ('Illinois', 'statewide', ''),
     'Ranked Choice Voting Maryland': ('Maryland', 'statewide', ''),
+    'Alaskans for Better Elections': ('Alaska', 'statewide', ''),
     "BetaNYC": ("New York", "local", "New York"),
     "Better Ballot SC": ("South Carolina", "statewide", ""),
     "Better Boundaries": ("Utah", "statewide", ""),
@@ -92,6 +93,7 @@ BY_NAME = {
     'Habitat for Humanity International': 'Global health and direct aid',
 }
 NOTES = {  # only where the donation link can mislead
+    'Alaskans for Better Elections': 'This form pays the c3 Foundation. The days figure comes from the c4 filing.',
     'Citizens Union': 'The page does not say which arm a gift funds.',
     'Seattle Subway': 'This page pays the arm that is not deductible. It links to the deductible Foundation.',
     'Wyoming Neighbors for Housing': 'This form pays the c4. The deductible c3 form is at wyoneighborsfoundation.org/donate-1.',

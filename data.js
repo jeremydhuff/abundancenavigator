@@ -3117,6 +3117,22 @@ window.DATA = {
    "cat": "State fiscal policy"
   },
   {
+   "name": "Alaskans for Better Elections",
+   "what": "Explains and defends Alaska's open primaries and ranked choice voting through public education and research.",
+   "impact": "Medium",
+   "detail": "$10,000 funds about 3.6 days",
+   "sort": 3.61,
+   "tax": "c3 arm only is deductible",
+   "link": "https://www.alaskansforbetterelections.com/donate-today/",
+   "action": "Donate",
+   "note": "This form pays the c3 Foundation. The days figure comes from the c4 filing.",
+   "state": "Alaska",
+   "also": [],
+   "scope": "state",
+   "city": "",
+   "cat": "Electoral reform"
+  },
+  {
    "name": "Housing Leadership Council of San Mateo County",
    "what": "Works with residents and local leaders to create and preserve affordable homes in San Mateo County.",
    "impact": "Medium",
