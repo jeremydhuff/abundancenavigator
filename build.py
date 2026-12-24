@@ -207,7 +207,6 @@ ALSO_UNDER = {
     'Federation of American Scientists': ['AI policy', 'Accelerating science'],
     'Bipartisan Policy Center': ['YIMBY and land value tax', 'Clean energy abundance', 'Electoral reform'],
     'Third Way': ['Clean energy abundance'],
-    'Foundation for American Innovation': ['Clean energy abundance', 'AI policy'],
     'Abundance Institute': ['Clean energy abundance', 'AI policy'],
     'Economic Innovation Group': ['YIMBY and land value tax'],
     'Progressive Policy Institute (PPI)': ['Clean energy abundance'],

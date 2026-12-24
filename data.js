@@ -3284,18 +3284,6 @@ window.DATA = {
    "cat": "Clean energy abundance"
   },
   {
-   "name": "Foundation for American Innovation",
-   "what": "Right-of-center tech policy group working on AI, energy and government modernization.",
-   "impact": "Small",
-   "detail": "$10,000 funds about 13 hours",
-   "sort": 0.56,
-   "tax": "Tax-deductible",
-   "link": "https://www.thefai.org/donate",
-   "action": "Donate",
-   "note": "",
-   "cat": "Clean energy abundance"
-  },
-  {
    "name": "Nuclear Innovation Alliance",
    "what": "Think tank working on policy and licensing that would let advanced nuclear energy grow.",
    "impact": "Medium",
@@ -3507,18 +3495,6 @@ window.DATA = {
    "sort": 0.72,
    "tax": "Tax-deductible",
    "link": "https://law-ai.org/support-us/",
-   "action": "Donate",
-   "note": "",
-   "cat": "AI policy"
-  },
-  {
-   "name": "Foundation for American Innovation",
-   "what": "Right-of-center tech policy group working on AI, energy and government modernization.",
-   "impact": "Small",
-   "detail": "$10,000 funds about 13 hours",
-   "sort": 0.56,
-   "tax": "Tax-deductible",
-   "link": "https://www.thefai.org/donate",
    "action": "Donate",
    "note": "",
    "cat": "AI policy"
@@ -3747,18 +3723,6 @@ window.DATA = {
    "sort": 0.33,
    "tax": "Tax-deductible",
    "link": "https://www.progressivepolicy.org/donate/",
-   "action": "Donate",
-   "note": "",
-   "cat": "Abundance and state capacity"
-  },
-  {
-   "name": "Foundation for American Innovation",
-   "what": "Right-of-center tech policy group working on AI, energy and government modernization.",
-   "impact": "Small",
-   "detail": "$10,000 funds about 13 hours",
-   "sort": 0.56,
-   "tax": "Tax-deductible",
-   "link": "https://www.thefai.org/donate",
    "action": "Donate",
    "note": "",
    "cat": "Abundance and state capacity"
