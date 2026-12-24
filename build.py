@@ -30,6 +30,9 @@ ATLAS = {
     "The Parents' Campaign Research and Education Fund": ('Mississippi', 'statewide', ''),
     'Think New Mexico': ('New Mexico', 'statewide', ''),
     'A+ Education Partnership': ('Alabama', 'statewide', ''),
+    'Govern For California': ('California', 'statewide', ''),
+    'Committee of Seventy': ('Pennsylvania', 'statewide', ''),
+    'FairVote Minnesota': ('Minnesota', 'statewide', ''),
 }
 # Which state holds the marker when one group is listed under several.
 HOME = {'Sightline Institute': 'Washington', 'Greater Greater Washington': 'District of Columbia',
@@ -65,6 +68,7 @@ BY_NAME = {
     'Habitat for Humanity International': 'Global health and direct aid',
 }
 NOTES = {  # only where the donation link can mislead
+    'Clean Tomorrow': 'The page does not say whether the c3 or c4 receives the gift.',
     'Abundant Housing LA': 'This page pays the c4. The deductible c3 form is separate.',
     'California YIMBY': 'Pick the c4 or c3 on this page. The main site button goes to a PAC.',
     'Gem State Housing Alliance': 'The giving page names a different legal entity from the one in the filings.',

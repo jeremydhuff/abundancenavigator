@@ -10,3 +10,5 @@ local-yimby-working/
 transit-energy-working/
 .claude/
 __pycache__/
+HANDOFF.md
+new-groups.json

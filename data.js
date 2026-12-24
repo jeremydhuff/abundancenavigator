@@ -271,6 +271,22 @@ window.DATA = {
    "cat": "State capacity"
   },
   {
+   "name": "Govern For California",
+   "what": "Network that works to counter special-interest influence on California's legislature, and writes on pension and budget spending.",
+   "impact": "Medium",
+   "detail": "$10,000 funds about 4 days",
+   "sort": 3.97,
+   "tax": "Not deductible",
+   "link": "https://www.governforcalifornia.org/donate",
+   "action": "Donate",
+   "note": "",
+   "state": "California",
+   "also": [],
+   "scope": "state",
+   "city": "",
+   "cat": "State capacity"
+  },
+  {
    "name": "Generation Housing",
    "what": "Advocates for more, varied and affordable homes in the North Bay, backing pro-housing policies and developments and organizing local residents.",
    "impact": "Medium",
@@ -492,7 +508,8 @@ window.DATA = {
   "State fiscal policy",
   "Education reform",
   "Construction costs and transit",
-  "State capacity"
+  "State capacity",
+  "Electoral reform"
  ],
  "atlas": [
   {
@@ -1202,6 +1219,22 @@ window.DATA = {
    "cat": "YIMBY and land value tax"
   },
   {
+   "name": "FairVote Minnesota",
+   "what": "Minnesota group campaigning for ranked choice voting. A separate organization from the national FairVote.",
+   "impact": "Large",
+   "detail": "$10,000 funds about 2.8 weeks (c4), about 9.3 days (c3)",
+   "sort": 19.78,
+   "tax": "c3 arm only is deductible",
+   "link": "https://fairvotemn.org/contribute/",
+   "action": "Donate",
+   "note": "",
+   "state": "Minnesota",
+   "also": [],
+   "scope": "state",
+   "city": "",
+   "cat": "Electoral reform"
+  },
+  {
    "name": "Workforce Housing Coalition of the Greater Seacoast",
    "what": "Works with towns and employers to expand housing options for workers through events, design charrettes, tours and policy discussion.",
    "impact": "Large",
@@ -1724,6 +1757,22 @@ window.DATA = {
    "cat": "State fiscal policy"
   },
   {
+   "name": "Greater Ohio Policy Center",
+   "what": "Ohio research and advocacy group that testifies on zoning, housing and transportation.",
+   "impact": "Medium",
+   "detail": "$10,000 funds about 4.6 days",
+   "sort": 4.62,
+   "tax": "Tax-deductible",
+   "link": "https://www.greaterohio.org/support",
+   "action": "Donate",
+   "note": "",
+   "state": "Ohio",
+   "also": [],
+   "scope": "state",
+   "city": "Columbus",
+   "cat": "YIMBY and land value tax"
+  },
+  {
    "name": "Think New Mexico",
    "what": "State think tank with an education reform program. Helped win more learning time in 2023 and wants elementary classes capped at 20.",
    "impact": "Medium",
@@ -1806,6 +1855,22 @@ window.DATA = {
    "lat": 37.775,
    "lon": -122.419,
    "cat": "Education reform"
+  },
+  {
+   "name": "Govern For California",
+   "what": "Network that works to counter special-interest influence on California's legislature, and writes on pension and budget spending.",
+   "impact": "Medium",
+   "detail": "$10,000 funds about 4 days",
+   "sort": 3.97,
+   "tax": "Not deductible",
+   "link": "https://www.governforcalifornia.org/donate",
+   "action": "Donate",
+   "note": "",
+   "state": "California",
+   "also": [],
+   "scope": "state",
+   "city": "",
+   "cat": "State capacity"
   },
   {
    "name": "Generation Housing",
@@ -2386,6 +2451,22 @@ window.DATA = {
    "cat": "State fiscal policy"
   },
   {
+   "name": "Wisconsin Policy Forum",
+   "what": "Nonpartisan Wisconsin research group. In March 2026 it published a study of development approval and permitting in metro Milwaukee.",
+   "impact": "Medium",
+   "detail": "$10,000 funds about 2 days",
+   "sort": 1.96,
+   "tax": "Tax-deductible",
+   "link": "https://wispolicyforum.org/donate/",
+   "action": "Donate",
+   "note": "",
+   "state": "Wisconsin",
+   "also": [],
+   "scope": "state",
+   "city": "",
+   "cat": "State fiscal policy"
+  },
+  {
    "name": "NC Budget & Tax Center",
    "what": "Researches and advocates on the North Carolina budget, taxes and public services.",
    "impact": "Medium",
@@ -2584,6 +2665,22 @@ window.DATA = {
    "cat": "YIMBY and land value tax"
   },
   {
+   "name": "Committee of Seventy",
+   "what": "Philadelphia good-government group leading Ballot PA, the coalition to repeal closed primaries. The Pennsylvania House passed HB 280 in September 2026.",
+   "impact": "Medium",
+   "detail": "$10,000 funds about 1.6 days",
+   "sort": 1.55,
+   "tax": "Tax-deductible",
+   "link": "https://seventy.org/make-an-impact-donate-today/",
+   "action": "Donate",
+   "note": "",
+   "state": "Pennsylvania",
+   "also": [],
+   "scope": "state",
+   "city": "",
+   "cat": "Electoral reform"
+  },
+  {
    "name": "Arkansas Advocates for Children and Families",
    "what": "Researches and advocates on the Arkansas budget, taxes and public services.",
    "impact": "Medium",
@@ -2646,6 +2743,22 @@ window.DATA = {
    "scope": "state",
    "city": "",
    "cat": "State capacity"
+  },
+  {
+   "name": "New Jersey Future",
+   "what": "Smart growth group working on missing-middle housing, zoning and state planning.",
+   "impact": "Medium",
+   "detail": "$10,000 funds about 1.2 days",
+   "sort": 1.21,
+   "tax": "Tax-deductible",
+   "link": "https://njfuture.org/donate",
+   "action": "Donate",
+   "note": "",
+   "state": "New Jersey",
+   "also": [],
+   "scope": "state",
+   "city": "Trenton",
+   "cat": "YIMBY and land value tax"
   },
   {
    "name": "NYU Furman Center",
@@ -3377,6 +3490,18 @@ window.DATA = {
    "link": "https://publicenterprise.org/",
    "action": "Contact to give",
    "note": "",
+   "cat": "Clean energy abundance"
+  },
+  {
+   "name": "Clean Tomorrow",
+   "what": "Nonpartisan group that builds state policy to clear barriers to siting clean energy, and runs the Siting Solutions Project. Works in states from a national base.",
+   "impact": "Medium",
+   "detail": "Estimate; no spending figure",
+   "sort": 2.28,
+   "tax": "c3 arm only is deductible",
+   "link": "https://cleantomorrow.org/contribute/",
+   "action": "Donate",
+   "note": "The page does not say whether the c3 or c4 receives the gift.",
    "cat": "Clean energy abundance"
   },
   {
