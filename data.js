@@ -5833,6 +5833,18 @@ window.DATA = {
    "cat": "Electoral reform"
   },
   {
+   "name": "Ballotpedia",
+   "what": "Nonpartisan encyclopedia of American politics covering elections, candidates and ballot measures. Run by the Lucy Burns Institute.",
+   "impact": "Small",
+   "detail": "$10,000 funds about 9.5 hours",
+   "sort": 0.4,
+   "tax": "Tax-deductible",
+   "link": "https://donate.ballotpedia.org/give/425767/#!/donation/checkout",
+   "action": "Donate",
+   "note": "",
+   "cat": "Electoral reform"
+  },
+  {
    "name": "Center for Election Innovation & Research (CEIR)",
    "what": "Works with election officials of both parties on secure, trusted elections, and matches officials with pro bono lawyers through the Election Official Legal Defense Network.",
    "impact": "Medium",
