@@ -5929,6 +5929,18 @@ window.DATA = {
    "cat": "Electoral reform"
   },
   {
+   "name": "State Navigate",
+   "what": "Nonpartisan data and news on state legislatures: district maps, election forecasts, polling and money in every state.",
+   "impact": "Medium",
+   "detail": "Estimate; no spending figure",
+   "sort": 9,
+   "tax": "Tax-deductible",
+   "link": "https://statenavigate.org/donate/",
+   "action": "Donate",
+   "note": "",
+   "cat": "Electoral reform"
+  },
+  {
    "name": "Ballot Lab",
    "what": "New research group that tests voting methods and shares the data openly. Run by the former head of the Center for Election Science.",
    "impact": "Large",
